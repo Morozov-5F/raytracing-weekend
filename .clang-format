@@ -1,9 +1,9 @@
+---
+Language: Cpp
 BasedOnStyle: Microsoft
 IndentWidth: 4
 ColumnLimit: 120
 UseTab: Never
-
-Language: Cpp
 AlignAfterOpenBracket: Align
 AllowShortFunctionsOnASingleLine: None
 AllowShortIfStatementsOnASingleLine: Never
@@ -16,3 +16,22 @@ IndentCaseLabels: true
 IncludeBlocks: Preserve
 PointerAlignment: Right
 SortIncludes: false
+---
+Language: ObjC
+BasedOnStyle: Microsoft
+IndentWidth: 4
+ColumnLimit: 120
+UseTab: Never
+AlignAfterOpenBracket: Align
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+BinPackArguments: true
+BinPackParameters: true
+BreakBeforeBraces: Allman
+BreakStringLiterals: false
+IndentCaseLabels: true
+IncludeBlocks: Preserve
+PointerAlignment: Right
+SortIncludes: false
+ObjCBlockIndentWidth: 4
